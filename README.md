@@ -1,16 +1,20 @@
 # Hi, I'm Vara
 
-### Business Systems Analyst • AI/ML Engineer • Data Science MSc
+### AI Engineer • RAG Agents • Agentic AI • Harness Engineering
 
-I'm a **Business Systems Analyst / AI-ML Engineer** based in the UK, working at the intersection of **business systems, data, automation, AI, and software engineering**.
+I'm an **AI Engineer** based in the UK, building production AI at the intersection of **RAG agents, agentic AI, harness engineering, computer vision and business systems**.
 
-I enjoy turning messy real-world business problems into practical technical solutions — from **SQL and ERP systems** to **computer vision, AI applications, dashboards, and automation**.
+My focus is the layer that lets agents work safely on their own inside a company: the **harness** — tools, context, memory, guardrails, approval gates and evaluation — so an agent can be trusted like a colleague, not just prompted like a chatbot. AI proposes, a human approves, and trust widens with evidence.
+
+I enjoy turning messy real-world business problems into practical technical solutions — from **ERP-grounded RAG agents and SQL** to **computer vision, automation and dashboards**.
 
 ---
 
 ## What I Work With
 
 ```text
+Agentic AI       → RAG Agents • Tool Use • Multi-Step Workflows • Human-in-the-Loop
+Harness Eng.     → Guardrails • Approval Gates • Evals • Injection Defence • Audit Trails
 AI / ML          → Python • YOLO • Computer Vision • Deep Learning
 Data             → SQL • Data Analysis • ETL • Dashboards
 Business Systems → Sage X3 • ERP • WMS • System Integration
@@ -23,6 +27,20 @@ Cloud            → Oracle Cloud • Deployment • Infrastructure
 ---
 
 ## Featured Projects
+
+### ERP RAG Agent — Sage X3 / SOPs
+
+A read-only RAG agent over ERP data and standard operating procedures, built for a production food-manufacturing environment.
+
+* Retrieval over SOPs and ERP context, grounded answers with sources
+* Read-only SQL / Sage access — the agent never writes
+* Approval gates before anything consequential
+* Failure-case driven fixes: context reports and batch-task awareness
+* Harness thinking throughout: skills, context, memory, guardrails
+
+**Focus:** RAG • Agentic AI • Harness Engineering • ERP
+
+---
 
 ### AI Livestock / Product Counting System
 
@@ -75,23 +93,23 @@ Building and supporting systems around:
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square\&logo=postgresql\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### AI & Data
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ### Backend & Infrastructure
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square\&logo=kubernetes\&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ### Business Systems
 
@@ -106,15 +124,14 @@ Coventry University
 
 ---
 
-## Currently Exploring
+## Currently Building Towards
 
-* Generative AI & LLM applications
-* Computer Vision
-* Machine Learning
-* Cloud & DevOps
-* AI-powered business automation
-* Data engineering & analytics
-* Production AI systems
+* **Harness engineering** — the tools, guardrails and evals that make agents trustworthy in production
+* **Agentic AI** — agents as colleagues: autonomous workflows with human approval where it matters
+* **RAG agents** — grounded retrieval over business systems, SOPs and documents
+* Agent safety: prompt-injection defence, data-leak prevention, least-privilege tool access
+* Computer Vision and edge AI
+* Production AI systems and AI-powered business automation
 
 ---
 
@@ -130,10 +147,10 @@ Coventry University
 
 I'm interested in opportunities involving:
 
-**AI/ML • Data Science • AI Engineering • Business Systems • Computer Vision • Software Engineering • Automation**
+**AI Engineering • RAG Agents • Agentic AI • Harness Engineering • Computer Vision • Business Systems • Automation**
 
 📫 **GitHub:** [@varaprasad1016](https://github.com/varaprasad1016)
 
 ---
 
-> *Building practical technology that solves real-world problems.*
+> *Building practical technology that solves real-world problems — and agents you can actually trust with the work.*
