@@ -138,8 +138,13 @@ Coventry University
 ## GitHub Stats
 
 <p align="center">
-  [![Vara's GitHub stats](https://github-stats-extended.vercel.app/api?username=varaprasad1016&show_icons=true&locale=en)]
-  [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=varaprasad1016&langs_count=6&layout=compact)]
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=varaprasad1016&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=21600" alt="Vara's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=varaprasad1016&layout=compact&langs_count=8&hide_border=true&cache_seconds=21600" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=varaprasad1016&hide_border=true" alt="Contribution streak" />
+</p>
 
 ---
 
