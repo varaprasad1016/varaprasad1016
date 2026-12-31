@@ -6,6 +6,9 @@ I'm an **AI Engineer** based in the UK, building production AI at the intersecti
 
 My focus is the layer that lets agents work safely on their own inside a company: the **harness** — tools, context, memory, guardrails, approval gates and evaluation — so an agent can be trusted like a colleague, not just prompted like a chatbot. AI proposes, a human approves, and trust widens with evidence.
 
+
+**Proof, not promises:** nearly 5 years' commercial AI (4 in the UK) • team lead on a production RAG-agent harness and a computer-vision system that cut working hours • 40 merged PRs • MSc Data Science, Coventry University
+
 I enjoy turning messy real-world business problems into practical technical solutions — from **ERP-grounded RAG agents and SQL** to **computer vision, automation and dashboards**.
 
 ---
@@ -145,6 +148,11 @@ Coventry University
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=varaprasad1016&hide_border=true" alt="Contribution streak" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=varaprasad1016&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
+</p>
+
 
 ---
 
