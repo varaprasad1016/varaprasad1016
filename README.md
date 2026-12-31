@@ -1,4 +1,4 @@
-# Hi, I'm Vara 👋
+# Hi, I'm Vara
 
 ### Business Systems Analyst • AI/ML Engineer • Data Science MSc
 
@@ -22,9 +22,9 @@ Cloud            → Oracle Cloud • Deployment • Infrastructure
 
 ---
 
-## 🧠 Featured Projects
+## Featured Projects
 
-### 🐄 AI Livestock / Product Counting System
+### AI Livestock / Product Counting System
 
 Computer-vision system designed for industrial environments.
 
@@ -108,13 +108,13 @@ Coventry University
 
 ## Currently Exploring
 
-* 🤖 Generative AI & LLM applications
-* 👁️ Computer Vision
-* 🧠 Machine Learning
-* ☁️ Cloud & DevOps
-* 🔗 AI-powered business automation
-* 📊 Data engineering & analytics
-* 🚀 Production AI systems
+* Generative AI & LLM applications
+* Computer Vision
+* Machine Learning
+* Cloud & DevOps
+* AI-powered business automation
+* Data engineering & analytics
+* Production AI systems
 
 ---
 
