@@ -9,6 +9,10 @@ My focus is the layer that lets agents work safely on their own inside a company
 
 **Proof, not promises:** nearly 5 years' commercial AI (4 in the UK) • team lead on a production RAG-agent harness and a computer-vision system that cut working hours • 40 merged PRs • MSc Data Science, Coventry University
 
+<p align="center">
+  <img src="assets/pixel-studio.svg" alt="Vara's pixel studio — agent proposes, human approves" width="900" />
+</p>
+
 I enjoy turning messy real-world business problems into practical technical solutions — from **ERP-grounded RAG agents and SQL** to **computer vision, automation and dashboards**.
 
 ---
